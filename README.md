@@ -11,13 +11,29 @@
 
 ### Introduction
 
-This project lists representative papers/codes/datasets about **Text-Driven 360-Degree Panorama Generation**, which aims to comprehensively and systematically summarize the recent advances from 2022 to 2025 to the best of our knowledge.
+This project lists representative papers/codes/datasets about **Text-Driven 360-Degree Panorama Generation**, which aims to comprehensively and systematically summarize the recent advances from 2022 to 2026 to the best of our knowledge.
 
 We aim to constantly update the latest relevant papers and help the community track this topic. If you find any missed resources or errors, please feel free to open an issue or make a pull request.
 
 ### Text-Only Generation
 
 Text-only generation focuses on synthesizing 360-degree panoramas from textual descriptions only.
+
+* **Bridging Language and Spherical Space: Object-Centric Control for Text-to-Panorama Generation.**<br>
+*Derui Li, Qian Qiao, Yuhao Sun, Wenhao Guo, Peng Lu.*<br>
+ACM MM 2026. [[PDF](https://arxiv.org/abs/2608.20691)]<br>
+
+* **Linear Fusion MultiDiffusion for Fast Training-Free Spherical Panorama Generation.**<br>
+*Akio Hayakawa, Yusuke Mukuta, Tatsuya Harada.*<br>
+ECCV 2026. [[PDF](https://arxiv.org/abs/2609.01997)] [[Project](https://ahykw.github.io/lfmd/)]<br>
+
+* **DiT360: High-Fidelity Panoramic Image Generation via Hybrid Training.**<br>
+*Haoran Feng, Dizhe Zhang, Xiangtai Li, Bo Du, Lu Qi.*<br>
+CVPR 2026. [[PDF](https://arxiv.org/abs/2510.11712)] [[Project](https://fenghora.github.io/DiT360-Page/)] [[Code]](https://github.com/Insta360-Research-Team/DiT360)<br>
+
+* **SphereDiff: Tuning-free 360° Static and Dynamic Panorama Generation via Spherical Latent Representation.**<br>
+*Minho Park, Taewoong Kang, Jooyeol Yun, Sungwon Hwang, Jaegul Choo.*<br>
+AAAI 2026. [[PDF](https://arxiv.org/abs/2504.14396)] [[Project](https://pmh9960.github.io/SphereDiff/)] [[Code]](https://github.com/pmh9960/SphereDiff)<br>
 
 * **Omni<sup>2</sup>: Unifying Omnidirectional Image Generation and Editing in an Omni Model.**<br>
 *Liu Yang, Huiyu Duan, Yucheng Zhu, Xiaohong Liu, Lu Liu, Zitong Xu, Guangji Ma, Xiongkuo Min, Guangtao Zhai, Patrick Le Callet.*<br>
@@ -30,6 +46,10 @@ ICCV 2025. [[PDF](https://arxiv.org/abs/2505.22129)] [[Code]](https://github.com
 * **Spherical Manifold Guided Diffusion Model for Panoramic Image Generation.**<br>
 *Xiancheng Sun, Mai Xu, Shengxi Li, Senmao Ma, Xin Deng, Lai Jiang, Gang Shen.*<br>
 CVPR 2025. [[PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Sun_Spherical_Manifold_Guided_Diffusion_Model_for_Panoramic_Image_Generation_CVPR_2025_paper.pdf)] [[Code]](https://github.com/chronos123/SMGD-CVPR2025)<br>
+
+* **Conditional Panoramic Image Generation via Masked Autoregressive Modeling.**<br>
+*Chaoyang Wang, Xiangtai Li, Lu Qi, Xiaofan Lin, Jinbin Bai, Qianyu Zhou, Yunhai Tong.*<br>
+NeurIPS 2025. [[PDF](https://arxiv.org/abs/2505.16862)] [[Project](https://wang-chaoyang.github.io/project/par/)] [[Code]](https://github.com/wang-chaoyang/par)<br>
 
 * **DiffPano: Scalable and Consistent Text to Panorama Generation with Spherical Epipolar-Aware Diffusion.**<br>
 *Weicai Ye, Chenhao Ji, Zheng Chen, Junyao Gao, Xiaoshui Huang, Song-Hai Zhang, Wanli Ouyang, Tong He, Cairong Zhao, Guofeng Zhang.*<br>
@@ -51,13 +71,29 @@ WACV 2024. [[PDF](https://arxiv.org/abs/2310.18840)] [[Project](https://littlewh
 *Zhaoxi Chen, Guangcong Wang, Ziwei Liu.*<br>
 TOG 2022 (SIGGRAPH Asia). [[PDF](https://arxiv.org/abs/2209.09898)] [[Project](https://frozenburning.github.io/projects/text2light/)] [[Code]](https://github.com/FrozenBurning/Text2Light)<br>
 
-* **Conditional Panoramic Image Generation via Masked Autoregressive Modeling.**<br>
-*Chaoyang Wang, Xiangtai Li, Lu Qi, Xiaofan Lin, Jinbin Bai, Qianyu Zhou, Yunhai Tong.*<br>
-arxiv 2025. [[PDF](https://arxiv.org/abs/2505.16862)] [[Project](https://wang-chaoyang.github.io/project/par/)] [[Code]](https://github.com/wang-chaoyang/par)<br>
+* **360FST: Fusing Spherical and Style LoRAs for Stylized 360-Degree Panoramic Image Generation.**<br>
+*Hai Wang, Mingzhi Dong, Stanislav Frolov, Xiaochen Yang, Jing-Hao Xue.*<br>
+arxiv 2026. [[PDF](https://arxiv.org/abs/2612.33018)] [[Project](https://littlewhitesea.github.io/360FST.github.io/)]<br>
 
-* **SphereDiff: Tuning-free Omnidirectional Panoramic Image and Video Generation via Spherical Latent Representation.**<br>
-*Minho Park, Taewoong Kang, Jooyeol Yun, Sungwon Hwang, Jaegul Choo.*<br>
-arxiv 2025. [[PDF](https://arxiv.org/abs/2504.14396)] [[Project](https://pmh9960.github.io/research/SphereDiff/)] [[Code]](https://github.com/pmh9960/SphereDiff)<br>
+* **Panova 1.0: A Foundation Model for Panoramic Image Generation.**<br>
+*Xinliang Wang, Yifeng Shi, Mingwei Xing, Weiwei Tan, Zhenjia Li, Jinrang Jia.*<br>
+arxiv 2026. [[PDF](https://arxiv.org/abs/2612.26631)] [[Project](https://fyting.github.io/Panova-1.0/)]<br>
+
+* **Enhancing In-context Panoramic Generation via Geometric-aware Pretraining.**<br>
+*Haoran Feng, Ruiyang Zhang, Longyi Zhang, Dizhe Zhang, Lu Qi.*<br>
+arxiv 2026. [[PDF](https://arxiv.org/abs/2607.08765)] [[Project](https://zry000.github.io/Canvas360/)] [[Code]](https://github.com/Insta360-Research-Team/Canvas360)<br>
+
+* **SpheRoPE: Zero-Shot Optimization-Free 360 Panorama Generation with Spherical RoPE.**<br>
+*Or Hirschorn, Aaron Olender, Eli Alshan, Ianir Ideses, Lior Fritz, Sagie Benaim.*<br>
+arxiv 2026. [[PDF](https://arxiv.org/abs/2606.32033)] [[Project](https://orhir.github.io/SpheRoPE/)] [[Code]](https://github.com/orhir/SpheRoPE)<br>
+
+* **SHERPA: Style-Aware Adaptation for Open-Domain Panorama Generation.**<br>
+*Jungwoon Kang, Haechan Shin, Jaehun Kim, Jongyoo Kim.*<br>
+arxiv 2026. [[PDF](https://arxiv.org/abs/2606.12213)]<br>
+
+* **TanDiT: Tangent-Plane Diffusion Transformer for High-Quality 360° Panorama Generation.**<br>
+*Hakan Çapuk, Andrew Bond, Muhammed Burak Kızıl, Emir Göçen, Erkut Erdem, Aykut Erdem.*<br>
+arxiv 2025. [[PDF](https://arxiv.org/abs/2506.21681)] [[Project](https://cyberiada.github.io/TanDiT/)]<br>
 
 * **Diffusion360: Seamless 360 Degree Panoramic Image Generation based on Diffusion Models.**<br>
 *Mengyang Feng, Jinlin Liu, Miaomiao Cui, Xuansong Xie.*<br>
@@ -66,6 +102,18 @@ arxiv 2023. [[PDF](https://arxiv.org/abs/2311.13141)] [[Code]](https://github.co
 ### Text-Driven NFoV Outpainting
 
 Text-driven narrow field-of-view (NFoV) outpainting enhances user control by conditioning the generation process on both textual prompts and initial narrow NFoV images.
+
+* **360Anything: Geometry-Free Lifting of Images and Videos to 360°.**<br>
+*Ziyi Wu, Daniel Watson, Andrea Tagliasacchi, David J. Fleet, Marcus A. Brubaker, Saurabh Saxena.*<br>
+ECCV 2026. [[PDF](https://arxiv.org/abs/2601.16192)] [[Project](https://360anything.github.io/)]<br>
+
+* **DiT360: High-Fidelity Panoramic Image Generation via Hybrid Training.**<br>
+*Haoran Feng, Dizhe Zhang, Xiangtai Li, Bo Du, Lu Qi.*<br>
+CVPR 2026. [[PDF](https://arxiv.org/abs/2510.11712)] [[Project](https://fenghora.github.io/DiT360-Page/)] [[Code]](https://github.com/Insta360-Research-Team/DiT360)<br>
+
+* **OPa-Ma: Text guided Mamba for 360-degree image out-painting.**<br>
+*Penglei Gao, Kai Yao, Tiandi Ye, Steven Z. Wang, Yuan Yao, Xiaofeng Wang.*<br>
+Pattern Recognition 2026. [[PDF](https://arxiv.org/abs/2407.10923)] [[Code]](https://github.com/PengleiGao/OPaMa)<br>
 
 * **Omni<sup>2</sup>: Unifying Omnidirectional Image Generation and Editing in an Omni Model.**<br>
 *Liu Yang, Huiyu Duan, Yucheng Zhu, Xiaohong Liu, Lu Liu, Zitong Xu, Guangji Ma, Xiongkuo Min, Guangtao Zhai, Patrick Le Callet.*<br>
@@ -87,6 +135,10 @@ CVPR 2025. [[PDF](https://arxiv.org/abs/2503.18420)] [[Project](https://isee-lab
 *Nikolai Kalischek, Michael Oechsle, Fabian Manhardt, Philipp Henzler, Konrad Schindler, Federico Tombari.*<br>
 ICLR 2025. [[PDF](https://arxiv.org/abs/2501.17162)] [[Project]](https://cubediff.github.io/)<br>
 
+* **Conditional Panoramic Image Generation via Masked Autoregressive Modeling.**<br>
+*Chaoyang Wang, Xiangtai Li, Lu Qi, Xiaofan Lin, Jinbin Bai, Qianyu Zhou, Yunhai Tong.*<br>
+NeurIPS 2025. [[PDF](https://arxiv.org/abs/2505.16862)] [[Project](https://wang-chaoyang.github.io/project/par/)] [[Code]](https://github.com/wang-chaoyang/par)<br>
+
 * **Autoregressive Omni-Aware Outpainting for Open-Vocabulary 360-Degree Image Generation.**<br>
 *Zhuqiang Lu, Kun Hu, Chaoyue Wang, Lei Bai, Zhiyong Wang.*<br>
 AAAI 2024. [[PDF](https://arxiv.org/abs/2309.03467)] [[Code]](https://github.com/zhuqiangLu/AOG-NET-360)<br>
@@ -99,13 +151,17 @@ ACM MM 2023. [[PDF](https://arxiv.org/abs/2308.14686)] [[Code]](https://github.c
 *Mohammad Reza Karimi Dastjerdi, Yannick Hold-Geoffroy, Jonathan Eisenmann, Siavash Khodadadeh, Jean-François Lalonde.*<br>
 3DV 2022. [[PDF](https://arxiv.org/abs/2204.07286)] [[Project](https://lvsn.github.io/ImmerseGAN/)]<br>
 
-* **Conditional Panoramic Image Generation via Masked Autoregressive Modeling.**<br>
-*Chaoyang Wang, Xiangtai Li, Lu Qi, Xiaofan Lin, Jinbin Bai, Qianyu Zhou, Yunhai Tong.*<br>
-arxiv 2025. [[PDF](https://arxiv.org/abs/2505.16862)] [[Project](https://wang-chaoyang.github.io/project/par/)] [[Code]](https://github.com/wang-chaoyang/par)<br>
+* **Panova 1.0: A Foundation Model for Panoramic Image Generation.**<br>
+*Xinliang Wang, Yifeng Shi, Mingwei Xing, Weiwei Tan, Zhenjia Li, Jinrang Jia.*<br>
+arxiv 2026. [[PDF](https://arxiv.org/abs/2612.26631)] [[Project](https://fyting.github.io/Panova-1.0/)]<br>
 
-* **OPa-Ma: Text Guided Mamba for 360-degree Image Out-painting.**<br>
-*Penglei Gao, Kai Yao, Tiandi Ye, Steven Wang, Yuan Yao, Xiaofeng Wang.*<br>
-arxiv 2024. [[PDF](https://arxiv.org/abs/2407.10923)] [[Code]](https://github.com/PengleiGao/OPaMa)<br>
+* **Enhancing In-context Panoramic Generation via Geometric-aware Pretraining.**<br>
+*Haoran Feng, Ruiyang Zhang, Longyi Zhang, Dizhe Zhang, Lu Qi.*<br>
+arxiv 2026. [[PDF](https://arxiv.org/abs/2607.08765)] [[Project](https://zry000.github.io/Canvas360/)] [[Code]](https://github.com/Insta360-Research-Team/Canvas360)<br>
+
+* **Gimbal360: Canonicalizing Planar Diffusion for Spherical Panorama Completion.**<br>
+*Yuqin Lu, Haofeng Liu, Yang Zhou, Yihua Dai, Guiqing Li, Shengfeng He, Jun Liang.*<br>
+arxiv 2026. [[PDF](https://arxiv.org/abs/2603.23179)] [[Project](https://orange-3dv-team.github.io/Gimbal360/)] [[Code]](https://github.com/Orange-3DV-Team/Gimbal360)<br>
 
 * **Diffusion360: Seamless 360 Degree Panoramic Image Generation based on Diffusion Models.**<br>
 *Mengyang Feng, Jinlin Liu, Miaomiao Cui, Xuansong Xie.*<br>
@@ -114,6 +170,38 @@ arxiv 2023. [[PDF](https://arxiv.org/abs/2311.13141)] [[Code]](https://github.co
 ### Emerging 3D Applications
 
 Recent text-driven 360-degree 3D scene generation methods utilize 360-degree panorama generation to bridge the gap between text prompts and 360-degree 3D scene reconstruction.
+
+* **Scene Generation at Absolute Scale: Utilizing Semantic and Geometric Guidance From Text for Accurate and Interpretable 3D Indoor Scene Generation.**<br>
+*Stefan Ainetter, Thomas Deixelberger, Edoardo A. Dominici, Philipp Drescher, Konstantinos Vardis, Markus Steinberger.*<br>
+ECCV 2026. [[PDF](https://arxiv.org/abs/2603.13910)] [[Project](https://d3ixi.github.io/GuidedSceneGen/)]<br>
+
+* **SphericalDreamer: Generating Navigable Immersive 3D Worlds with Panorama Fusion.**<br>
+*Antoine Schnepf, Karim Kassab, Flavian Vasile, Andrew I. Comport.*<br>
+ICML 2026. [[PDF](https://arxiv.org/abs/2605.19974)] [[Project](https://sphericaldreamer.github.io/)] [[Code]](https://github.com/AntoineSchnepf/SphericalDreamer)<br>
+
+* **Stepper: Stepwise Immersive Scene Generation with Multiview Panoramas.**<br>
+*Felix Wimbauer, Fabian Manhardt, Michael Oechsle, Nikolai Kalischek, Christian Rupprecht, Daniel Cremers, Federico Tombari.*<br>
+CVPR 2026 Findings. [[PDF](https://arxiv.org/abs/2603.28980)] [[Project](https://fwmb.github.io/stepper/)]<br>
+
+* **PSGS: Text-driven Panorama Sliding Scene Generation via Gaussian Splatting.**<br>
+*Xin Zhang, Shen Chen, Jiale Zhou, Lei Li.*<br>
+ICASSP 2026. [[PDF](https://arxiv.org/abs/2602.00463)]<br>
+
+* **SceneDreamer360: Text-Driven 3D-Consistent Scene Generation With Panoramic Gaussian Splatting.**<br>
+*Wenrui Li, Fucheng Cai, Yapeng Mi, Zhe Yang, Wangmeng Zuo, Xingtao Wang, Xiaopeng Fan.*<br>
+IEEE TMM 2026. [[PDF](https://arxiv.org/abs/2408.13711)] [[Project](https://scenedreamer360.github.io/)] [[Code]](https://github.com/liwrui/SceneDreamer360)<br>
+
+* **HoloDreamer: Holistic 3D Panoramic Scene Generation From Text Descriptions.**<br>
+*Haiyang Zhou, Xinhua Cheng, Wangbo Yu, Yonghong Tian, Li Yuan.*<br>
+IEEE TVCG 2026. [[PDF](https://arxiv.org/abs/2407.15187)] [[Project](https://zhouhyocean.github.io/holodreamer/)] [[Code]](https://github.com/zhouhyOcean/HoloDreamer)<br>
+
+* **Generating 360° Video is What You Need For a 3D Scene.**<br>
+*Zhaoyang Zhang, Yannick Hold-Geoffroy, Miloš Hašan, Ziwen Chen, Fujun Luan, Julie Dorsey, Yiwei Hu.*<br>
+SIGGRAPH Asia 2025. [[PDF](https://arxiv.org/abs/2504.02045)] [[Project](https://zhaoyangzh.github.io/projects/worldprompter/)]<br>
+
+* **PanoDreamer: Consistent Text to 360-Degree Scene Generation.**<br>
+*Zhexiao Xiong, Zhang Chen, Zhong Li, Yi Xu, Nathan Jacobs.*<br>
+CVPRW 2025 (CV4Metaverse). [[PDF](https://arxiv.org/abs/2504.05152)]<br>
 
 * **LayerPano3D: Layered 3D Panorama for Hyper-Immersive Scene Generation.**<br>
 *Shuai Yang, Jing Tan, Mengchen Zhang, Tong Wu, Yixuan Li, Gordon Wetzstein, Ziwei Liu, Dahua Lin.*<br>
@@ -127,17 +215,53 @@ ECCV 2024. [[PDF](https://arxiv.org/abs/2404.06903)] [[Project](https://dreamsce
 *Yikun Ma, Dandan Zhan, Zhi Jin.*<br>
 IJCAI 2024. [[PDF](https://arxiv.org/abs/2405.05768)] [[Code]](https://github.com/Mr-Ma-yikun/FastScene)<br>
 
-* **SceneDreamer360: Text-Driven 3D-Consistent Scene Generation with Panoramic Gaussian Splatting.**<br>
-*Wenrui Li, Yapeng Mi, Fucheng Cai, Zhe Yang, Wangmeng Zuo, Xingtao Wang, Xiaopeng Fan.*<br>
-arxiv 2024. [[PDF](https://arxiv.org/abs/2408.13711)] [[Project](https://scenedreamer360.github.io/)] [[Code]](https://github.com/liwrui/SceneDreamer360)<br>
+* **HY-World 2.0: A Multi-Modal World Model for Reconstructing, Generating, and Simulating 3D Worlds.**<br>
+*Team HY-World.*<br>
+arxiv 2026. [[PDF](https://arxiv.org/abs/2604.14268)] [[Project](https://3d-models.hunyuan.tencent.com/world/)] [[Code]](https://github.com/Tencent-Hunyuan/HY-World-2.0)<br>
 
-* **HoloDreamer: Holistic 3D Panoramic World Generation from Text Descriptions.**<br>
-*Haiyang Zhou, Xinhua Cheng, Wangbo Yu, Yonghong Tian, Li Yuan.*<br>
-arxiv 2024. [[PDF](https://arxiv.org/abs/2407.15187)] [[Project](https://zhouhyocean.github.io/holodreamer/)] [[Code]](https://github.com/zhouhyOcean/HoloDreamer)<br>
+* **RoamScene3D: Immersive Text-to-3D Scene Generation via Adaptive Object-aware Roaming.**<br>
+*Jisheng Chu, Wenrui Li, Rui Zhao, Wangmeng Zuo, Shifeng Chen, Xiaopeng Fan.*<br>
+arxiv 2026. [[PDF](https://arxiv.org/abs/2601.19433)] [[Code]](https://github.com/JS-CHU/RoamScene3D)<br>
+
+* **Matrix-3D: Omnidirectional Explorable 3D World Generation.**<br>
+*Zhongqi Yang, Wenhang Ge, Yuqi Li, Jiaqi Chen, Haoyuan Li, Mengyin An, Fei Kang, Hua Xue, Baixin Xu, Yuyang Yin, Eric Li, Yang Liu, Yikai Wang, Hao-Xiang Guo, Yahui Zhou.*<br>
+arxiv 2025. [[PDF](https://arxiv.org/abs/2508.08086)] [[Project](https://matrix-3d.github.io/)] [[Code]](https://github.com/SkyworkAI/Matrix-3D)<br>
+
+* **HunyuanWorld 1.0: Generating Immersive, Explorable, and Interactive 3D Worlds from Words or Pixels.**<br>
+*Team HunyuanWorld.*<br>
+arxiv 2025. [[PDF](https://arxiv.org/abs/2507.21809)] [[Project](https://3d-models.hunyuan.tencent.com/world/)] [[Code]](https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0)<br>
 
 ### Text-Driven 360-Degree Panoramic Video Generation
 
 Recent progress in text-driven 360-degree panoramic image synthesis has spurred research into the more challenging task: text-driven 360-degree panoramic video generation.
+
+* **PanoWorld: Geometry-Consistent Panoramic Video World Modeling.**<br>
+*Le Jiang, Xiangyu Bai, Bishoy Galoaa, Shayda Moezzi, Caleb James Lee, Tooba Imtiaz, Edmund Yeh, Jennifer Dy, Yanzhi Wang, Sarah Ostadabbas.*<br>
+NeurIPS 2026. [[PDF](https://arxiv.org/abs/2605.15391)] [[Project](https://drow999.github.io/PanoWorld/)] [[Code]](https://github.com/ostadabbas/PanoWorld)<br>
+
+* **Linear Fusion MultiDiffusion for Fast Training-Free Spherical Panorama Generation.**<br>
+*Akio Hayakawa, Yusuke Mukuta, Tatsuya Harada.*<br>
+ECCV 2026. [[PDF](https://arxiv.org/abs/2609.01997)] [[Project](https://ahykw.github.io/lfmd/)]<br>
+
+* **360Anything: Geometry-Free Lifting of Images and Videos to 360°.**<br>
+*Ziyi Wu, Daniel Watson, Andrea Tagliasacchi, David J. Fleet, Marcus A. Brubaker, Saurabh Saxena.*<br>
+ECCV 2026. [[PDF](https://arxiv.org/abs/2601.16192)] [[Project](https://360anything.github.io/)]<br>
+
+* **SphereDiff: Tuning-free 360° Static and Dynamic Panorama Generation via Spherical Latent Representation.**<br>
+*Minho Park, Taewoong Kang, Jooyeol Yun, Sungwon Hwang, Jaegul Choo.*<br>
+AAAI 2026. [[PDF](https://arxiv.org/abs/2504.14396)] [[Project](https://pmh9960.github.io/SphereDiff/)] [[Code]](https://github.com/pmh9960/SphereDiff)<br>
+
+* **ViewPoint: Panoramic Video Generation with Pretrained Diffusion Models.**<br>
+*Zixun Fang, Kai Zhu, Zhiheng Liu, Yu Liu, Wei Zhai, Yang Cao, Zheng-Jun Zha.*<br>
+NeurIPS 2025. [[PDF](https://arxiv.org/abs/2506.23513)] [[Project](https://becauseimbatman0.github.io/ViewPoint)] [[Code]](https://github.com/ali-vilab/ViewPoint)<br>
+
+* **TiP4GEN: Text to Immersive Panorama 4D Scene Generation.**<br>
+*Ke Xing, Hanwen Liang, Dejia Xu, Yuyang Yin, Konstantinos N. Plataniotis, Yao Zhao, Yunchao Wei.*<br>
+ACM MM 2025. [[PDF](https://arxiv.org/abs/2508.12415)] [[Project](https://ke-xing.github.io/TiP4GEN/)] [[Code]](https://github.com/ke-xing/TiP4GENCode)<br>
+
+* **HoloTime: Taming Video Diffusion Models for Panoramic 4D Scene Generation.**<br>
+*Haiyang Zhou, Wangbo Yu, Jiawen Guan, Xinhua Cheng, Yonghong Tian, Li Yuan.*<br>
+ACM MM 2025. [[PDF](https://arxiv.org/abs/2504.21650)] [[Project](https://zhouhyocean.github.io/holotime/)] [[Code]](https://github.com/PKU-YuanGroup/HoloTime)<br>
 
 * **DynamicScaler: Seamless and Scalable Video Generation for Panoramic Scenes.**<br>
 *Jinxiu Liu, Shaoheng Lin, Yinxiao Li, Ming-Hsuan Yang.*<br>
@@ -147,22 +271,33 @@ CVPR 2025. [[PDF](https://arxiv.org/abs/2412.11100v1)] [[Project](https://dynami
 *Muyang Zhang, Yuzhi Chen, Rongtao Xu, Changwei Wang, Jinming Yang, Weiliang Meng, Jianwei Guo, Huihuang Zhao, and Xiaopeng Zhang.*<br>
 AAAI 2025. [[PDF](https://ojs.aaai.org/index.php/AAAI/article/view/33089)]<br>
 
+* **PanoWan: Lifting Diffusion Video Generation Models to 360° with Latitude/Longitude-aware Mechanisms.**<br>
+*Yifei Xia, Shuchen Weng, Siqi Yang, Jingqi Liu, Chengxuan Zhu, Minggui Teng, Zijian Jia, Han Jiang, Boxin Shi.*<br>
+NeurIPS 2025. [[PDF](https://arxiv.org/abs/2505.22016)] [[Project](https://panowan.variantconst.com/)] [[Code]](https://github.com/VariantConst/PanoWan)<br>
+
 * **360DVD: Controllable Panorama Video Generation with 360-Degree Video Diffusion Model.**<br>
 *Qian Wang, Weiqi Li, Chong Mou, Xinhua Cheng, Jian Zhang.*<br>
 CVPR 2024. [[PDF](https://arxiv.org/abs/2401.06578)] [[Project](https://akaneqwq.github.io/360DVD/)] [[Code]](https://github.com/Akaneqwq/360DVD)<br>
 
-* **PanoWan: Lifting Diffusion Video Generation Models to 360° with Latitude/Longitude-aware Mechanisms.**<br>
-*Yifei Xia, Shuchen Weng, Siqi Yang, Jingqi Liu, Chengxuan Zhu, Minggui Teng, Zijian Jia, Han Jiang, Boxin Shi.*<br>
-arxiv 2025. [[PDF](https://arxiv.org/abs/2505.22016)] [[Project](https://panowan.variantconst.com/)] [[Code]](https://github.com/VariantConst/PanoWan)<br>
+* **Hearing Where It Is Seen: Training-free Joint Generation of 360-degree Video and Object-level Spatial Audio for Virtual Reality.**<br>
+*Minjae Kim, Sanghyun Seo.*<br>
+arxiv 2026. [[PDF](https://arxiv.org/abs/2612.44450)]<br>
+
+* **PanoWorld: Real-World Panoramic Generation.**<br>
+*Haoyuan Li, Dizhe Zhang, Yuemei Zhou, Xiangkai Zhang, Haoran Feng, Xiaofan Lin, Wenjie Jiang, Bo Du, Ming-Hsuan Yang, Lu Qi.*<br>
+arxiv 2026. [[PDF](https://arxiv.org/abs/2607.09661)] [[Project](https://lihaoy-ux.github.io/panoworld-page/)] [[Code]](https://github.com/Insta360-Research-Team/PanoWorld)<br>
+
+* **SpheRoPE: Zero-Shot Optimization-Free 360 Panorama Generation with Spherical RoPE.**<br>
+*Or Hirschorn, Aaron Olender, Eli Alshan, Ianir Ideses, Lior Fritz, Sagie Benaim.*<br>
+arxiv 2026. [[PDF](https://arxiv.org/abs/2606.32033)] [[Project](https://orhir.github.io/SpheRoPE/)] [[Code]](https://github.com/orhir/SpheRoPE)<br>
+
+* **PanoLora: Bridging Perspective and Panoramic Video Generation with LoRA Adaptation.**<br>
+*Zeyu Dong, Yuyang Yin, Yuqi Li, Eric Li, Hao-Xiang Guo, Yikai Wang.*<br>
+arxiv 2025. [[PDF](https://arxiv.org/abs/2509.11092)]<br>
 
 * **VideoPanda: Video Panoramic Diffusion with Multi-view Attention.**<br>
 *Kevin Xie, Amirmojtaba Sabour, Jiahui Huang, Despoina Paschalidou, Greg Klar, Umar Iqbal, Sanja Fidler, Xiaohui Zeng.*<br>
 arxiv 2025. [[PDF](https://arxiv.org/abs/2504.11389)] [[Project](https://research.nvidia.com/labs/toronto-ai/VideoPanda/)]<br>
-
-* **SphereDiff: Tuning-free Omnidirectional Panoramic Image and Video Generation via Spherical Latent Representation.**<br>
-*Minho Park, Taewoong Kang, Jooyeol Yun, Sungwon Hwang, Jaegul Choo.*<br>
-arxiv 2025. [[PDF](https://arxiv.org/abs/2504.14396)] [[Project](https://pmh9960.github.io/research/SphereDiff/)] [[Code]](https://github.com/pmh9960/SphereDiff)<br>
-
 
 
 ### Benchmark
@@ -376,7 +511,7 @@ If this repository benefits your research, please consider citing our paper.
 
 ```bibtex
 @article{wang2025survey,
-    author  = {Wang, Hai and Xiang, Xiaoyu and Xia, Weihao and Xue, Jing-Hao},
+    author  = {Wang, Hai and Xiang, Xiaoyu and Xia, Weihao and Xia, Weihao and Xue, Jing-Hao},
     title   = {A Survey on Text-Driven 360-Degree Panorama Generation},
     journal = {arxiv preprint arxiv: 2502.14799},
     year={2025}
